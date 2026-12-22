@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="160 115 850 460" class="lamp-on" role="img" aria-label="厚壁保温箱 · 紫"><title>厚壁保温箱 · 紫</title><style>
+svg{--ink:#333c3c;--paper:#f4f3ee;--accent:#c1633e;background:var(--paper);font-family:Arial,'Microsoft YaHei',sans-serif}
+path,circle,rect,ellipse{stroke:var(--ink);stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+.assembly{cursor:pointer;outline:none}.assembly :is(path,circle,rect){transition:stroke .18s,filter .18s}
+.assembly:is(:hover,:focus-visible,.selected) :is(path,circle,rect){stroke:var(--accent)}
+.assembly:is(:hover,:focus-visible,.selected){filter:drop-shadow(0 0 2px #c1633e25)}
+.rubber{fill:#3b4242;stroke-width:2.6}.tire-edge{fill:none;stroke:#737976;stroke-width:.8}.rim{fill:var(--rim,#d3d5cf);stroke:#b2b7b0;stroke-width:2}
+.spoke{fill:var(--spoke,#adb3ae);stroke:#424c49;stroke-width:1.2}.wire-spoke{fill:none;stroke:var(--spoke,#adb3ae);stroke-width:1.2}.tread{fill:none;stroke:#818682;stroke-width:.7}
+.disc{fill:#b5b9b3;stroke-width:1.2}.disc-inner{fill:none;stroke:#858e87;stroke-width:.7}.hole{fill:#464f4a;stroke:none}
+.hub{fill:#dce0d7}.bolt{fill:#d5d8ce;stroke-width:1.1}.hair{fill:none;stroke-width:.6}.valve{stroke-width:2}
+.frame{fill:none;stroke:#4c5752;stroke-width:10}.frame-inner{fill:none;stroke:#88918a;stroke-width:3}
+.swingarm{fill:#68726b;stroke-width:2}.controller{fill:#8f9890}.fin{fill:none;stroke:#5d6861;stroke-width:1}
+.stand,.stand-back{fill:none;stroke:#4b5650;stroke-width:5}.stand-back{stroke-width:3}
+.metal,.shock-rod,.clamp{fill:#b9c0b5}.shock-body{fill:#535e56}.spring{fill:none;stroke:#c5c9be;stroke-width:3}
+.mount,.lug{fill:#858f84}.lug{stroke-width:1.2}.fork-back{stroke:#414b48;stroke-width:9}.fork-rod{stroke:#bec6bb;stroke-width:7}
+.fork-sleeve{stroke:#68756b;stroke-width:12}.steerer{stroke:#657067;stroke-width:8}.caliper{fill:#626f62}
+.dark-panel,.mudflap{fill:#525d55}.reflector{fill:#b77053;stroke-width:.9}.shell{fill:#d6d9ce;stroke-width:2}
+.shell-light{fill:#e6e8de;stroke-width:.8}.shell-side,.lower-panel{fill:#b9c0b2;stroke-width:1}.inner-panel{fill:#626f64}
+.seam{fill:none;stroke:#7f8b7c;stroke-width:.85}.tail-light{fill:#a95d4a;stroke-width:.8}.vent{fill:#647361;stroke-width:.8}
+.deck{fill:#adb7a9}.deck-top{fill:#5c695b;stroke-width:.8}.grip{stroke:#a0ac99;stroke-width:1}.battery-cover{fill:#d4d9cc;stroke-width:.8}
+.handle-recess{fill:#677362;stroke-width:.7}.signal{fill:#d3ad6b;stroke-width:.9}.fender{fill:#cbd2c3;stroke-width:1.7}
+.fender-stay{stroke-width:3}.seat-mount{fill:#5f6d5d}.saddle{fill:#4e5b4e;stroke-width:2.1}.seat-stitch{fill:none;stroke:#9aa591;stroke-width:.7}
+.seat-seam{stroke:#303e31;stroke-width:1.2}.rack{fill:none;stroke:#495b49;stroke-width:5}.rack-pad{fill:#566b50}
+.cargo{fill:var(--cargo,#77886b);stroke-width:2}.cargo-inset{fill:var(--inset,#829177);stroke:#586b51;stroke-width:1}.box-lid{fill:var(--lid,#99a58a);stroke-width:2}
+.insulation-seam{fill:none;stroke:#485840;stroke-width:1.2;stroke-dasharray:3 3}.shell-detail{fill:none;stroke:#7f8b7c;stroke-width:2.4}
+.box-handle{fill:none;stroke:#485840;stroke-width:4}.strap{fill:#43553d;stroke-width:.9}.buckle{fill:#b7bda9;stroke-width:1}
+.cargo-label{fill:#c7cbb6;stroke:#627158;stroke-width:.8}
+.brand{font-size:11px;font-weight:700;letter-spacing:1.1px;fill:#65705e}.handlebar-housing{fill:#697768;stroke-width:1.8}
+.ground-shadow{fill:#3541320c;stroke:none}.ground-line{fill:none;stroke:#c7ccbf;stroke-width:1}
+.grip-rubber{stroke:#39463c;stroke-width:10}.grip-rib{stroke:#7f8d7b;stroke-width:.8}.brake-lever{fill:none;stroke-width:2.4}
+.mirror-arm{fill:none;stroke:#4d5b4c;stroke-width:3}.mirror{fill:#71806f;stroke-width:1.8}.cable{fill:none;stroke:#53624e;stroke-width:1.6}
+.lamp-housing{fill:#697767;stroke-width:1.4}.lens{fill:var(--lens,#e2e7d3);stroke:#a5af98;stroke-width:.8}.lens-rib{fill:none;stroke:#94a18a;stroke-width:.6}
+.light-beam{fill:var(--beam,#e6d598);fill-opacity:.333;stroke:none;opacity:0;pointer-events:none;transition:opacity .2s}svg.lamp-on .light-beam{opacity:1}
+.lid-pivot{transform-origin:207px 181px;transition:transform .35s}svg.lid-open .lid-pivot{transform:rotate(-13deg)}
+.extra-tie{fill:none;stroke:#43553d;stroke-width:3}.phone-body{fill:var(--phone,#454d50);stroke-width:1.2}.phone-arm{fill:none;stroke:var(--phone,#454d50);stroke-width:5}.phone-brace{fill:none;stroke:var(--phone,#454d50);stroke-width:3}.phone-device,.phone-pad{fill:#303a3d;stroke-width:.9}.phone-screen{fill:#9daea5;stroke-width:.7}.phone-map{fill:none;stroke:#dbe3ce;stroke-width:1}.phone-ring{fill:none;stroke:#87948d;stroke-width:2}.phone-gasket{fill:#586864;stroke-width:.7}
+svg.line-mode :is(.phone-body,.phone-device,.phone-screen,.phone-pad,.phone-gasket){fill:var(--paper)}
+svg.line-mode :is(.rubber,.rim,.spoke,.disc,.hub,.controller,.shock-body,.swingarm,.dark-panel,.mudflap,.shell,.shell-light,.shell-side,.lower-panel,.inner-panel,.deck,.deck-top,.saddle,.cargo,.cargo-inset,.box-lid,.strap,.rack-pad,.handlebar-housing,.mirror,.lamp-housing,.fender){fill:var(--paper)}
+svg.line-mode :is(.tread,.spring,.grip,.grip-rib,.seat-stitch){stroke:#84907f}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+svg{background:transparent}</style><g class="assembly" data-part="extraBox" tabindex="0" role="button" aria-label="加装配送箱" aria-pressed="false"><rect class="rack-pad" x="548" y="418" width="139" height="7" rx="2"/><circle class="bolt" cx="552" cy="423" r="1.5" /><path class="hair" d="M551.325 423h1.35" /><circle class="bolt" cx="683" cy="423" r="1.5" /><path class="hair" d="M682.325 423h1.35" /><g transform="translate(402 94.6) scale(.72 1.1)" style="--cargo:#8965a9;--lid:#b497cd;--inset:#9b7bb8"><path class="cargo" d="M203 177Q200 177 199 191L202 278Q203 294 222 294H370Q388 294 390 277L394 191Q394 177 383 177Z" /><path class="cargo-inset" d="M215 193Q212 190 212 204L215 270Q215 282 227 282H365Q378 282 378 270L381 204Q381 192 369 192Z" /><path class="insulation-seam" d="M221 202V269H369V202Z" /><path class="insulation-seam" d="M231 196V279M360 196V279M216 256H378" /><rect class="cargo-label" x="260" y="209" width="73" height="39" rx="8"/><rect class="strap" x="204" y="222" width="12" height="42" rx="5"/><rect class="strap" x="379" y="222" width="12" height="42" rx="5"/><rect class="reflector" x="218" y="270" width="17" height="8" rx="1"/><rect class="reflector" x="359" y="270" width="15" height="8" rx="1"/><g class="lid-pivot"><path class="box-lid" d="M197 180L199 158Q200 145 216 145H377Q393 145 395 158L398 180Q297 190 197 180Z" /><path class="insulation-seam" d="M209 158H383M207 177H387" /><path class="box-handle" d="M270 159V153Q270 147 277 147H316Q323 147 323 153V159" /></g><rect class="buckle" x="238" y="173" width="13" height="26" rx="3"/><rect class="buckle" x="343" y="173" width="13" height="26" rx="3"/></g><path class="extra-tie" d="M566 416V426H560M662 416V426H668" /><circle class="bolt" cx="563" cy="426" r="1.5" /><path class="hair" d="M562.325 426h1.35" /><circle class="bolt" cx="665" cy="426" r="1.5" /><path class="hair" d="M664.325 426h1.35" /></g></svg>
